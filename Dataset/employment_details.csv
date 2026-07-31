@@ -1,0 +1,41 @@
+employment_id,customer_id,employment_type,employer_name,monthly_income,years_in_current_job
+1,1,Salaried,Infosys Pvt. Ltd.,76000.00,4.5
+2,2,Salaried,Accenture Pvt. Ltd.,92000.00,6.0
+3,3,Self-employed,Mehta Textiles,125000.00,11.0
+4,4,Contract,Retail Desk Services,28000.00,1.2
+5,5,Self-employed,Khan Traders,68000.00,7.5
+6,6,Salaried,TCS Pvt. Ltd.,84000.00,5.0
+7,7,Retired,,45000.00,0.0
+8,8,Contract,MediaWorks Studio,36000.00,2.0
+9,9,Salaried,Rajasthan Motors,72000.00,8.0
+10,10,Salaried,HDFC Life,88000.00,5.0
+11,11,Student,,18000.00,0.5
+12,12,Salaried,City Hospital,65000.00,7.0
+13,13,Self-employed,Desai Electronics,54000.00,4.0
+14,14,Salaried,PharmaCore Pvt. Ltd.,97000.00,6.0
+15,15,Self-employed,Malhotra Foods,150000.00,14.0
+16,16,Salaried,Finserve Pvt. Ltd.,78000.00,4.0
+17,17,Contract,AppCraft Labs,42000.00,1.5
+18,18,Salaried,Eastern Retail,70000.00,9.0
+19,19,Retired,,52000.00,0.0
+20,20,Salaried,ICICI Securities,104000.00,7.0
+21,21,Self-employed,Jain Furniture,61000.00,6.0
+22,22,Contract,Garment Hub,32000.00,1.0
+23,23,Self-employed,Qureshi Auto Works,73000.00,8.0
+24,24,Salaried,Chennai Port Trust,83000.00,12.0
+25,25,Student,,16000.00,0.2
+26,26,Salaried,Bajaj Finance,69000.00,3.0
+27,27,Self-employed,Sawant Logistics,115000.00,10.0
+28,28,Salaried,Wipro Pvt. Ltd.,90000.00,5.5
+29,29,Self-employed,Sinha Printing,48000.00,5.0
+30,30,Contract,CallCare Services,30000.00,1.8
+31,31,Salaried,Persistent Systems,98000.00,6.0
+32,32,Student,,22000.00,0.4
+33,33,Self-employed,Trivedi Packaging,82000.00,7.0
+34,34,Contract,EventKart,26000.00,0.8
+35,35,Retired,,39000.00,0.0
+36,36,Salaried,Delhi Metro,87000.00,9.0
+37,37,Salaried,Hyundai Motors,74000.00,5.0
+38,38,Salaried,Lucknow University,76000.00,13.0
+39,39,Contract,QuickDelivery,34000.00,1.1
+40,40,Salaried,IBM Pvt. Ltd.,95000.00,4.8

@@ -1,0 +1,6 @@
+loan_type_id,loan_type_name,secured_flag,base_interest_rate,max_tenure_months
+1,Home Loan,Yes,8.50,240
+2,Personal Loan,No,14.00,60
+3,Auto Loan,Yes,10.25,84
+4,Education Loan,No,11.75,120
+5,Small Business Loan,No,13.25,96
